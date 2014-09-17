@@ -128,24 +128,67 @@ Where `My first commit message` is a brief description of the changes you made w
 
 ## 3. Branching and Merging
 
+One of the really neat things about Git is that it allows us to have multiple versions of our project on our computer at the same time.  This allows Git to associate certain changes with a particular "branch" of your project.  
 
+A good way to think about it is with a real-world use case: say you're working on a new feature for a project that is in production (people are using your project in the real world).  You need to makes sure you have a version on your computer that matches the one that everyone is using, but you also need to be able to work on new features.  By creating a new branch and adding the new feature there, you allow yourself to jump back and forth between your project as everyone else has it, and your project with the new feature that's being worked on.  Once you're done with your new feature, you can merge the new branch back into the main branch (called the `master` branch) and then send that our to your users, creating a new starting point for future branches.  This is how Git becomes really powerful -- by allowing you to have many branches for one project, you can neatly organize different changes to your code, but then easily combine these different versions as you finish what we're working on.
 
-## 4. Revert Your Commits
-
-Now that we can make commits, it's important to know how to revert them.  We'll quickly make a new commit using the following commands
+So to demonstrate this, we'll go ahead and make a new branch and then merge it into the master.  Start out by creating a new branch like this:
 
 ```bash
-touch revertme.txt
-git add revertme.txt
-git commit -m "Added commit to revert"
+git branch my-new-branch
 ```
 
-Now, you can check out the list of all your commits using the `git log` command.  There are many options that you can pass to it to print the list out in different ways, but we'll use `git low --oneline` to keep the list simple and neat
+This will create a new branch called, you guessed it, `my-new-branch`.  Now, this *does not* automatically cause your project to start adding changes to this branch, all it does it create it.  You can get a list of all of your branches using the command `git branch`.  Doing so will result in something like this:
+
+```bash
+$ git branch
+* master
+  my-new-branch
+```
+
+As you can see, `master` still has the `*` next to it, meaning that that is the current active branch.
+
+To switch to the branch that we just made, we'll need to use the `checkout` command like so:
+
+```bash
+git checkout my-new-branch
+```
+
+This will cause Git to start tracking changes relative to this branch, as we'll see in the moment.  If you check `git branch` again now, you'll see that the `*` is now next to `my-new-branch` instead.
+
+Now we'll go ahead and make a new file, stage, and commit it.
+
+```bash
+touch new-branch-file.txt
+git add new-branch-file.txt
+git commit -m "This commit is on the new branch"
+```
+
+Now is a good time to note that it's pretty easy to see a list of your commits with the `git log` command.  You can get all sorts of different views of your project by adding different flags to the command, but we'll just use one that will make the list nice and clean.  So, run the command `git log --oneline` and you'll see something like this:
 
 ```bash
 $ git log --online
+61919ad This commit is on the new branch
 c9a3daa Added commit to revert
 2d7390b My first commit message
 ```
 
-So, by reverting the most recent commit, we'll remove the file that we just created.  
+As you can see, we have 3 commits currently: the two that were originally from the master branch, and then the one that we just created here.  To demonstrate how Git tracks the branches separately, switch back to the master branch and then run the `log` command again and notice how the input only shows the two commits from before.
+
+Now that we've created our new branch and added a file, we want to get our changes back into master.  This is done by `merging` the two branches.  So, makes sure you're on the `master` branch and run the following command:
+
+```bash
+git merge my-new-branch
+```
+
+That's it! If you check the commit log, you'll see that there are now three commits in the `master` branch -- Git took the changes that we made to `my-new-branch` and applied them to `master`, and we didn't hit any snags.  On more complicated projects, this will not always be the case, but that's a more advanced topic that we'll cover elsewhere.
+
+Now that we have all of our changes from `my-new-branch` in `master`, we don't need `my-new-branch` anymore.  All merging does is apply the changes that Git tracked one branch to another -- it doesn't remove the branch that was merged.  To do this, we can run the following command:
+
+```bash
+git branch -d my-new-branch
+```
+
+Now, if you list the branches, you'll see that only `master` is available.  If you don't need a branch anymore, it's good practice to remove it to keep things nice and clean.
+
+## 4. Revert Your Commits
