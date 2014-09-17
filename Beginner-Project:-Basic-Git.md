@@ -5,7 +5,7 @@ This project will walk you through getting to know Git and Github by walking thr
 
 1. [Creating a project on your computer](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Basic-Git#1-creating-a-new-project)
 2. [Stage and committing files](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Basic-Git#2-staging-and-committing-files)
-3. Branching your project and merging branches
+3. [Branching your project and merging branches](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Basic-Git#3-branching-and-merging)
 4. Revert changes that you made to your project
 5. Storing changes on Github
 
