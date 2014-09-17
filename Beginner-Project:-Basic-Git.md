@@ -5,8 +5,8 @@ This project will walk you through getting to know Git and Github by walking thr
 
 1. [Creating a project on your computer](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Basic-Git#1-creating-a-new-project)
 2. [Stage and committing files](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Basic-Git#2-staging-and-committing-files)
-3. Revert changes that you made to your project
-4. Branching your project and merging branches
+3. Branching your project and merging branches
+4. Revert changes that you made to your project
 5. Storing changes on Github
 
 **Note:** When the guide refers to executing a command, it means to do so in the command line.  On a Mac, you'll want to use Terminal or [iTerm 2](http://iterm2.com). On Windows, you should be using the Git Bash program that's installed if you follow [these instructions](https://github.com/Pitt-CSC/learn-git/wiki/Installing-Git:-Windows#graphical-installer-recommended).
@@ -126,3 +126,27 @@ git commit -m "My first commit message"
 ```
 
 Where `My first commit message` is a brief description of the changes you made within this commit.  This message should be short and to the point -- there are ways to add more details about your changes, but we'll look at that at another time.
+
+## 3. Branching and Merging
+
+
+
+## 4. Revert Your Commits
+
+Now that we can make commits, it's important to know how to revert them.  We'll quickly make a new commit using the following commands
+
+```bash
+touch revertme.txt
+git add revertme.txt
+git commit -m "Added commit to revert"
+```
+
+Now, you can check out the list of all your commits using the `git log` command.  There are many options that you can pass to it to print the list out in different ways, but we'll use `git low --oneline` to keep the list simple and neat
+
+```bash
+$ git log --online
+c9a3daa Added commit to revert
+2d7390b My first commit message
+```
+
+So, by reverting the most recent commit, we'll remove the file that we just created.  
