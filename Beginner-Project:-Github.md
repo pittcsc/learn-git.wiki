@@ -4,7 +4,7 @@ Learning to Use Github
 While Git is great on its own, its real power becomes apparent when you learn how to use it to store your code on a server and collaborate on projects through it.  This project will show you how to host a Git repository on Github, and explain the mechanics of pushing and pulling to it.  Specifically, it will cover:
 
 1. [Creating a remote repository on Github](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Github#1-create-a-remote-repository)
-2. Pushing to a repository
+2. [Pushing to a repository](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Github#2-add-the-remote-repository-to-your-project)
 3. Pulling from a repository
 
 ***
