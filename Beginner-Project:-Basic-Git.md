@@ -13,3 +13,29 @@ This project will walk you through getting to know Git and Github by walking thr
 
 ***
 
+# Vocabulary
+
+Some terms to be aware of while reading through these instructions
+
+**Directory**
+- A folder on your computer
+
+**Home folder**
+- The folder on your computer that most of your personal files are kept in
+- In OSX systems, this folder can be found at `/Users/*your-user-name*/`
+- In Windows systems, this folder can be found at `/c/Users/*your-user-name*/`
+
+***
+
+# 1. Creating a New Project
+
+The first thing that we'll want to do is create a new project to be tracked by Git.  To start off, open your command line program and enter the following commands:
+
+```bash
+mkdir projects
+cd projects
+mkdir git-beginner-project
+cd git-beginner-project
+```
+
+What this does is create a new folder called `projects` inside your home folder, step inside of it using the `cd` command, then do the same with the `git-beginner-project` folder.
