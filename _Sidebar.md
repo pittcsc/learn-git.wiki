@@ -3,7 +3,7 @@
 - Installation
     - [Mac](https://github.com/Pitt-CSC/learn-git/wiki/Installing-Git:-Mac)
     - [Windows](https://github.com/Pitt-CSC/learn-git/wiki/Installing-Git:-Windows)
-- [Setup](https://github.com/Pitt-CSC/learn-git/wiki/Setting-Up-Git)
+- [[Setup|Setting Up Git]]
 
 ### Projects
 
