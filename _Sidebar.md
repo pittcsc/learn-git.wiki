@@ -9,6 +9,8 @@
 
 - Beginner Level
     - [Git Basics](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Basic-Git)
+    - [Github](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Github)
+
 
 ### Other Resources
 
