@@ -3,7 +3,7 @@ Getting to Know Git
 
 This project will walk you through getting to know Git and Github by walking through...
 
-1. [[Creating a project on your computer|create-project]]
+1. [[Creating a project on your computer|1-creating-a-new-project]]
 2. Stage and committing files
 3. Revert changes that you made to your project
 4. Branching your project and merging branches
