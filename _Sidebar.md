@@ -1,4 +1,4 @@
-# [Home](https://github.com/Pitt-CSC/learn-git/wiki)
+## [Home](https://github.com/Pitt-CSC/learn-git/wiki)
 
 ### Installing Git
 
