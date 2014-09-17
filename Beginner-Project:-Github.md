@@ -5,7 +5,7 @@ While Git is great on its own, its real power becomes apparent when you learn ho
 
 1. [Creating a remote repository on Github](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Github#1-create-a-remote-repository)
 2. [Pushing to a repository](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Github#2-add-the-remote-repository-to-your-project)
-3. Pulling from a repository
+3. [Pulling from a repository](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Github#3-pulling-code-from-the-server)
 
 ***
 
