@@ -27,7 +27,9 @@ Some terms to be aware of while reading through these instructions
 
 ***
 
-# 1. Creating a New Project
+# Steps
+
+## 1. Creating a New Project
 
 The first thing that we'll want to do is create a new project to be tracked by Git.  To start off, open your command line program and enter the following commands:
 
@@ -39,3 +41,19 @@ cd git-beginner-project
 ```
 
 What this does is create a new folder called `projects` inside your home folder, step inside of it using the `cd` command, then do the same with the `git-beginner-project` folder.
+
+Now that we have a place to create your project, we want Git to set itself up to track the files inside this folder.  To do that, we run the following command:
+
+```bash
+git init .
+```
+
+This tells Git to `init`, or initialize, a new project inside the current directory (which is refered to by a `.`).
+
+If you see a message like this:
+
+```bash
+Initialized empty Git repository in c:/Users/alex/projects/.git/
+```
+
+Then you're all set!
