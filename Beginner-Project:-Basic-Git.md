@@ -192,3 +192,23 @@ git branch -d my-new-branch
 Now, if you list the branches, you'll see that only `master` is available.  If you don't need a branch anymore, it's good practice to remove it to keep things nice and clean.
 
 ## 4. Revert Your Commits
+
+Say that you made a commit or two but you're not happy with the results, and you want to revert back to a previous point in your project.  This is actually really easy to do with Git! Since Git understands everything to do with files in terms of additions and deletions, it can easily look at a commit and do the opposite of it.  So for example, using the below command...
+
+```bash
+git revert HEAD
+```
+
+Git will look at the most recent commit to HEAD (the current branch) and create a new commit that does the opposite of whatever was changed.   Now, we'll have three commits in our history -- the new one will take the project back to where it was before we branched off and added that new file.  By creating a new commit to revert changes, Git makes sure that you can always revert your revert if you change your mind.
+
+It's also possible to revert multiple commits at once.  For example, `git revert HEAD~1` will roll back the last two commits, `HEAD~2` will do the last three, etc.
+
+It's also possible to revert a project to a specific point based on the commit hash.  Each and every commit generates its own unique identification number called a hash.  If you know the hash for a commit, you can revert the project to that state by doing:
+
+```bash
+git revert {hash}
+```
+
+***
+
+There is a lot more to know about Git, but this will give you the basics to get you started.
