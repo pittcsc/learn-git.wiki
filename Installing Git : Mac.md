@@ -1,6 +1,6 @@
 # Installation Steps on OSX
 
-## Through Homebrew
+## Homebrew
 
 ### 1. Install Homebrew
 
