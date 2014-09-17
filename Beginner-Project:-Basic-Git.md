@@ -29,7 +29,7 @@ Some terms to be aware of while reading through these instructions
 
 # Steps
 
-## <a name="create-project"></a> 1. Creating a New Project
+## 1. Creating a New Project
 
 The first thing that we'll want to do is create a new project to be tracked by Git.  To start off, open your command line program and enter the following commands:
 
