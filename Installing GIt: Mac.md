@@ -22,7 +22,6 @@ brew install git
 
 Boom. Git installed. Two commands. Mind = blown. :boom: 
 
-
 ## Graphical Installer
 
 Git has a graphical installer for OSX that you can find [here](http://sourceforge.net/projects/git-osx-installer/).  It might be an easier option for some users, however we still recommend Homebrew because you'll likely need to install it sooner or later, and it makes it really easy to update to a newer version in the future.
