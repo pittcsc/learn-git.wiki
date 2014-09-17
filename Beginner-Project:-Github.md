@@ -7,7 +7,7 @@ This tutorial assumes that you've completed the [basic Git tutorial](https://git
 
 This project will show you how to host a Git repository on Github, and explain the mechanics of pushing and pulling to it.  Specifically, it will cover:
 
-1. Creating a remote repository on Github
+1. [Creating a remote repository on Github](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Github#1-create-a-remote-repository)
 2. Pushing to a repository
 3. Pulling from a repository
 
