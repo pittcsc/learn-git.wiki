@@ -10,7 +10,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 
 That's it! Once Homebrew is finished installing, move onto the next step
 
-## Installing Git
+## 2. Installing Git
 
 `Git` happens to be one of Homebrew's many awesome packages.  To get Git installed on your computer, simply run the following in your terminal:
 
