@@ -4,6 +4,6 @@
 - [Windows](https://github.com/Pitt-CSC/learn-git/wiki/Installing-Git:-Windows)
 - Linux
 
-### Other Useful Links
+### Other Resources
 
 - [Git Ready](http://gitready.com)
