@@ -1,8 +1,9 @@
 ### Installing Git
 
-- [Mac](https://github.com/Pitt-CSC/learn-git/wiki/Installing-Git:-Mac)
-- [Windows](https://github.com/Pitt-CSC/learn-git/wiki/Installing-Git:-Windows)
-- Linux
+- Installation
+    - [Mac](https://github.com/Pitt-CSC/learn-git/wiki/Installing-Git:-Mac)
+    - [Windows](https://github.com/Pitt-CSC/learn-git/wiki/Installing-Git:-Windows)
+- Setup
 
 ### Projects
 
