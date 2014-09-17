@@ -3,7 +3,7 @@ Getting to Know Git
 
 This project will walk you through getting to know Git and Github by walking through...
 
-1. [Creating a project on your computer](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Basic-Git#1-creating-a-new-project)
+1. [[Creating a project on your computer|create-project]]
 2. Stage and committing files
 3. Revert changes that you made to your project
 4. Branching your project and merging branches
@@ -29,7 +29,7 @@ Some terms to be aware of while reading through these instructions
 
 # Steps
 
-## 1. Creating a New Project
+## <a name="create-project"></a> 1. Creating a New Project
 
 The first thing that we'll want to do is create a new project to be tracked by Git.  To start off, open your command line program and enter the following commands:
 
