@@ -22,8 +22,8 @@ Some terms to be aware of while reading through these instructions
 
 **Home folder**
 - The folder on your computer that most of your personal files are kept in
-- In OSX systems, this folder can be found at `/Users/*your-user-name*/`
-- In Windows systems, this folder can be found at `/c/Users/*your-user-name*/`
+- On OS X, this folder can be found at `/Users/{username}`
+- On Windows, this folder can be found at `C:\Users\{username}`
 
 ***
 
