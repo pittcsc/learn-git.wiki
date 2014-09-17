@@ -4,7 +4,7 @@ Getting to Know Git
 This project will walk you through getting to know Git and Github by walking through...
 
 1. [Creating a project on your computer](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Basic-Git#1-creating-a-new-project)
-2. Stage and committing files
+2. [Stage and committing files](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Basic-Git#2-staging-and-committing-files)
 3. Revert changes that you made to your project
 4. Branching your project and merging branches
 5. Storing changes on Github
