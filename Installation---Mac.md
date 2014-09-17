@@ -18,6 +18,6 @@ That's it! Once Homebrew is finished installing, move onto the next step
 brew install git
 ```
 
-:boom: . Git installed. Two commands. Mind = blown.
+Boom. Git installed. Two commands. Mind = blown. :boom: 
 
 Now that Git is installed on your system, check out our beginner project to get familiar with how it works!
