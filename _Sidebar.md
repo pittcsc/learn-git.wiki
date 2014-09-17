@@ -13,3 +13,4 @@
 ### Other Resources
 
 - [Git Ready](http://gitready.com)
+- [Command Cheat Sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
