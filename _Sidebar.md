@@ -1,5 +1,3 @@
-## [Home](https://github.com/Pitt-CSC/learn-git/wiki)
-
 ### Installing Git
 
 - [Mac](https://github.com/Pitt-CSC/learn-git/wiki/Installing-Git:-Mac)
