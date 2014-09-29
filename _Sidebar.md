@@ -16,3 +16,4 @@
 
 - [Git Ready](http://gitready.com)
 - [Command Cheat Sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+- [Submodule Cheat Sheet](http://blog.jacius.info/git-submodule-cheat-sheet/)
