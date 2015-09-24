@@ -14,7 +14,7 @@ While Git is great on its own, its real power becomes apparent when you learn ho
 Make sure you've done the following before following this project
 
 1. [The basic Git tutorial](https://github.com/Pitt-CSC/learn-git/wiki/Beginner-Project:-Basic-Git)
-2. [Set up your computer to authenticate with Github](https://github.com/Pitt-CSC/learn-git/wiki/Setting-Up-Git#authenticating-with-github))
+2. [Set up your computer to authenticate with Github](https://github.com/Pitt-CSC/learn-git/wiki/Setting-Up-Git#authenticating-with-github)
 
 ***
 
