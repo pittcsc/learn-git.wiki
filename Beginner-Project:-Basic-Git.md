@@ -167,7 +167,7 @@ git commit -m "This commit is on the new branch"
 Now is a good time to note that it's pretty easy to see a list of your commits with the `git log` command.  You can get all sorts of different views of your project by adding different flags to the command, but we'll just use one that will make the list nice and clean.  So, run the command `git log --oneline` and you'll see something like this:
 
 ```bash
-$ git log --online
+$ git log --oneline
 61919ad This commit is on the new branch
 c9a3daa Added commit to revert
 2d7390b My first commit message
