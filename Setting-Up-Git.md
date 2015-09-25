@@ -35,4 +35,6 @@ You also have to do a one-time setup between your computer and Github, so Github
 
 [Github's guide to adding SSH keys to Github](https://help.github.com/articles/generating-ssh-keys#platform-mac)
 
+> **Windows Users:** You might see something about a command called `pbcopy` that will not work on Windows.  If you see this, it's just asking you to copy the contents of that file to the clipboard.  You can open that file in a text editor and copy the contents that way instead.
+
 You can also set up more basic authentication over HTTPS, but I highly recommend SSH instead because using SSH authentication makes enabling [2-factor authentication](http://en.wikipedia.org/wiki/Multi-factor_authentication) on your Github account a lot easier.
